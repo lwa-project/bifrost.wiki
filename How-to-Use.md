@@ -1,3 +1,10 @@
+## Contents
+
+1. [Read, Copy and Print a Filterbank File](#filterbank)
+2. [Create a Pulsar Search Pipeline](#pulsarsearch)
+
+## <a name="filterbank">Read, Copy and Print a filterbank file</a>
+
 The following is a basic implementation of a processing pipeline in Bifrost. It creates two rings, sets `ring0` to read in data from a filterbank file, copies the data from `ring0` to `ring1`, then prints out the size of each data sequence contained in `ring1`. 
 
 ````python
@@ -115,3 +122,6 @@ def main():
 if __name__ == '__main__':
    main()
 ````
+
+
+## <a name="pulsarsearch">Create a Pulsar Search Pipeline</a>
